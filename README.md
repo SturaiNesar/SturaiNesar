@@ -1,16 +1,13 @@
-## Hi there 👋
+Hi, I’m Sturai.
 
-<!--
-**SturaiNesar/SturaiNesar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m a Software Engineering student at University of the People.
+Currently learning Java and web development.
 
-Here are some ideas to get you started:
+🔧 Technologies:
+- Java
+- HTML & CSS
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 Current focus:
+- Building beginner-level academic projects
+- Strengthening programming fundamentals
